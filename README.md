@@ -1,10 +1,6 @@
-## 👋🏼 Hello, anon friend
+#### I am a ✨[theoretical physicist](https://www.astro.sunysb.edu/steinkirch/)✨ by training  (B.Sc. from University of Sao Paulo; M.Sc. *en route*, Ph.D. from Stony Brook University; graduate research at the Los Alamos National Laboratory and Brookhaven National Laboratory; [undergraduate research](https://web.archive.org/web/20090620090344/http://www.steinkirch.org/) at NASA Goddard Space Center; read about my journey to [becoming a doctor](https://marina.nullstar.fun/pages/qa.html#religions-2)) and a ✨[software engineer](https://marina.nullstar.fun/)✨ by trade (Shopify, Apple, Etsy, Yelp, startups, and private projects — both as an individual contributor and in leadership roles). 
 
-<br>
-
-#### I am a ✨[theoretical physicist by training](https://www.astro.sunysb.edu/steinkirch/)✨  (B.Sc. from University of Sao Paulo; M.Sc. *en route*, Ph.D. from Stony Brook University; graduate research at the Los Alamos National Laboratory and Brookhaven National Laboratory; [undergraduate research](https://web.archive.org/web/20090620090344/http://www.steinkirch.org/) at NASA Goddard Space Center; read more about my journey to becoming a doctor [here](https://marina.nullstar.fun/pages/qa.html#religions-2)) and a ✨[software engineer by trade](https://marina.nullstar.fun/)✨ (Shopify, Apple, Etsy, Yelp, startups, and private projects — both as an individual contributor and in leadership roles). 
-
-#### I started [coding in middle school](https://web.archive.org/web/20070322015644/http://fly.to/bytegirl), and over nearly three decades of uninterrupted work in engineering and science, I've worked on a wide range of problems. Although I have deep expertise in several fields, I'm a proud generalist and systems thinker. Perhaps my greatest technical strengths lie in building fast, architecting creative solutions, and tackling new and challenging problems (which, by the way, is simply perfect for the SI age).
+#### I started [coding in middle school](https://web.archive.org/web/20070322015644/http://fly.to/bytegirl), and over nearly three decades of uninterrupted work in engineering and science, I've worked on a wide range of problems. Although I have deep expertise in several fields, I'm a proud generalist and systems thinker.
 
 #### My story with SI/AI/ML began back in high school, when I won first place in a national competition with an Expert Systems project (“AI Doctor”); continued during my Ph.D., when I wrote my thesis on the equation of state of neutron stars at Los Alamos, while pursuing graduate coursework in ML and robotics. Throughout many [moments](https://singularity.nullstar.fun/ouroboros-statement.html) in my engineering career, SI/AI/ML has remained a recurring theme.
 
@@ -12,7 +8,10 @@
 
 <br>
 
----
+> [!TIP]
+> Check out my posts in December 2026: [A Guide to Multi-Agent SWE Straight Outta SF](https://marina.nullstar.fun/blog/report_multi_agents.html) · [Towards a SotA Data Layer for Agentic Memory](https://marina.nullstar.fun/blog/idea_documents_to_agents.html) · [Herding My Coding Agents on Omarchy](https://marina.nullstar.fun/blog/idea_herding.html)
+
+<br>
 
 ### 🌞 My Open-Source Software Life
 
